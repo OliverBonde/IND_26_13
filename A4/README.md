@@ -171,11 +171,11 @@ Figure 7. Visualization and export of calculated acoustic requirements.
 | `IfcBuildingStorey` | Identifying and selecting building levels. |
 | `IfcSpace` with geometry | Identifying rooms, their locations and shapes for floor plans and adjacency detection. Room names and descriptions are displayed to help the user. |
 | `IfcSpace` area quantities | Displaying room areas in the room classification table. |
-| `IfcWall` and `IfcSlab` | Identifying and verifying walls and floor slabs separating adjacent rooms. |
+| `IfcWall` | Identifying and verifying walls separating adjacent rooms. |
 | `IfcDoor` and associated openings | Detecting direct door connections, which can affect the required R'w. |
 | `IfcRelSpaceBoundary` (optional) | Identifying room boundaries and shared building elements. If unavailable, the tool uses geometry to detect adjacency. |
 
-The most important requirement is that rooms are represented as `IfcSpace` objects with usable geometry. Walls, slabs and door information are needed for reliable acoustic analysis, while `IfcRelSpaceBoundary` is optional.
+The most important requirement is that rooms are represented as `IfcSpace` objects with usable geometry. Walls and door information are needed for reliable acoustic analysis, while `IfcRelSpaceBoundary` is optional.
 
 Room functions are not automatically read from the IFC model. Instead, the user assigns the relevant BR18 room categories.
 
