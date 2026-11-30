@@ -14,13 +14,20 @@ Our project focuses on using OpenBIM to identify the required airborne sound ins
 
 The intended use case is to support acousticians and building designers during the planning and design stages by making it easier to identify acoustic requirements. The tool determines the required sound insulation but does not verify whether the existing walls comply with these requirements.
 
-### Previous assignments
 
-- [A1 – Forensic BIM](https://github.com/OliverBonde/IND_26_13/tree/main/A1)
-- [A2 – Use Case](https://github.com/OliverBonde/IND_26_13/tree/main/A2)
-- [A3 – Teach](https://github.com/OliverBonde/IND_26_13/tree/main/A3)
-- [A4A – Our tool](https://github.com/OliverBonde/IND_26_13/tree/main/A4A)
-- [*A4 – Starter-framework version of our tool*](https://github.com/OliverBonde/IND_26_13/tree/main/A4)
+### Project development and previous assignment outcomes
+
+Our project developed through the different assignments, from defining a feasible BIM tool concept to implementing the tool and reflecting on the results.
+
+- **[A1 – Forensic BIM](../A1):** Investigation of information in an IFC model.
+- **[A2 – Use Case](../A2):** Definition of the acoustic problem and intended BIM use case.
+- **[A3 – Teach](../A3/README%201.md):** Development of a tutorial explaining how to turn an interest into a feasible BIM tool idea.
+- **[A4A – Full tool](../A4A):** Development of our IFC-based tool for determining required R'w values according to BR18.
+- **[*A4 – Starter-framework version of our tool*](../A4):** A simplified, reusable IFC data extraction script.
+- **A5 – Reflect (this document):** Evaluation of our tool, feedback, learning experiences, and future applications of OpenBIM.
+
+
+
 
 # Group reflection: Feedback on the tutorial
 
@@ -40,7 +47,7 @@ The tool is primarily intended for use during **Stages B and C**, where the room
 
 The tool has the greatest value when room functions have been assigned and the architectural layout is sufficiently mature to evaluate relationships between spaces. Since the tool identifies sound insulation requirements based on room usage and adjacency, it can support both architects and acoustic engineers during the detailed design process.
 
-In **Stage D**, the tool can also be used as a validation tool to check the final model and verify compliance with the specified requirements. However, opportunities for design changes are more limited at this stage, making the tool more useful as a quality assurance tool rather than a design support tool.
+In **Stage D**, the tool can help review the required R'w values for the final model and identify wall separations that need further assessment. However, it cannot verify acoustic compliance because it does not evaluate the actual sound insulation of the walls. Since opportunities for design changes are more limited at this stage, it is mainly useful as a supporting quality-assurance tool.
 
 ---
 
