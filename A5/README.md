@@ -24,17 +24,21 @@
 
 ### Summary of peer feedback
 
-We hardly got any feedback on the tutorial apart from "great work", and thus there is not much to reflect on.
+We received very limited feedback on the tutorial apart from comments such as "great work", and therefore there is not much direct feedback to reflect on. However, the positive response indicated that the tutorial was easy to follow and that the functionality of the tool was communicated clearly.
 
 ### Did the tool address the identified use case?
 
-[Answer here, considering feedback and limitations.]
+The tool we developed ultimately addressed the core processes identified in our original use case from A2. The purpose of the tool was to assist acoustic engineers in classifying rooms, assigning room usages, and identifying the corresponding airborne sound insulation requirements according to BR18 requirements.
+
+During development, we shifted our focus more toward the user interface and the interaction between the user and the tool. As a result, our original BPMN diagram remains relevant, but the updated version became less focused on the technical functionality of the tool itself and more focused on the interactions and decision-making processes of the user. While the implementation does not automate the entire workflow, it successfully supports the user in navigating the IFC model and identifying the relevant sound insulation requirements in a structured way.
 
 ### Advanced Building Design stage
-Mainly stages B and C, when the room layout is mostly fixed but the walls can still change. In stage D it can be used to check the final model.
 
+The tool is primarily intended for use during **Stages B and C**, where the room layout is largely defined but wall configurations can still be modified. At these stages, the tool can support decision-making and help ensure that acoustic requirements are identified and considered before the design is finalized.
 
-[Identify and justify the relevant stage(s): A, B, C and/or D.]
+The tool has the greatest value when room functions have been assigned and the architectural layout is sufficiently mature to evaluate relationships between spaces. Since the tool identifies sound insulation requirements based on room usage and adjacency, it can support both architects and acoustic engineers during the detailed design process.
+
+In **Stage D**, the tool can also be used as a validation tool to check the final model and verify compliance with the specified requirements. However, opportunities for design changes are more limited at this stage, making the tool more useful as a quality assurance tool rather than a design support tool.
 
 ---
 
