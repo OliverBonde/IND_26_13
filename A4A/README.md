@@ -6,7 +6,7 @@
 **Group:** 13 <br>
 **Case model:** `26-01-D-ARCH.ifc`, however the tool works on any IFC.
 
-### What is in this A4 folder
+### What is in this A4A folder
 
 | File | What it does |
 |---|---|
@@ -22,7 +22,7 @@
 | `floor_plan_export.py` | Exports floor plans with room classifications, R'w visualizations, and legends to PDF and SVG. |
 | `ui_english.py` | Manages Danish and English translations of the application's interface and messages. |
 
-[`A4A`](../A4A) contains a very simplified version of the tool, made to fit Tim's framework ([node-comply-template](https://github.com/timmcginley/node-comply-template)). It extracts information from every `IfcSpace` in the IFC model, including room number (`Number` property, or `IfcSpace.Description` as backup), IFC room name (`IfcSpace.Name`), level (`IfcBuildingStorey`), description (`IfcSpace.LongName`), and space area (`IfcQuantityArea`, using `NetFloorArea` when available, in m²), and saves the results as `result.json` located [here](https://github.com/OliverBonde/IND_26_13/tree/main/A4A/window_count/results). The full tool is in this folder (`A4`).
+[`A4`](../A4) contains a very simplified version of the tool, made to fit Tim's framework ([node-comply-template](https://github.com/timmcginley/node-comply-template)). It extracts information from every `IfcSpace` in the IFC model, including room number (`Number` property, or `IfcSpace.Description` as backup), IFC room name (`IfcSpace.Name`), level (`IfcBuildingStorey`), description (`IfcSpace.LongName`), and space area (`IfcQuantityArea`, using `NetFloorArea` when available, in m²), and saves the results as `result.json` located [here](https://github.com/OliverBonde/IND_26_13/tree/main/A4/window_count/results). The full tool is in this folder (`A4A`).
 
 
 ## 1. About the tool
@@ -49,7 +49,7 @@ The tool relies heavily on user input and is therefore intended to support, rath
 
 The as-is process (the whole acoustic use case) is in our A2: [`A2/Images/diagram.svg`](../A2/Images/diagram.svg).
 
-The to-be process with the tool is below. Blue steps are done by the user, white steps are done automatically by the tool, and the yellow box is the identification of which rooms are separated by what. Orange boxes are ideas that are not implemented. The editable file is [`A4_to-be_BPMN.bpmn`](images/A4_to-be_BPMN.bpmn).
+The to-be process with the tool is below. Blue steps are done by the user, white steps are done automatically by the tool, and the yellow box is the identification of which rooms are separated by what. Orange boxes are ideas that are not implemented. The editable file is [`A4A_to-be_BPMN.bpmn`](images/A4_to-be_BPMN.bpmn).
 
 ![To-be BPMN of the tool](images/A4_to-be_BPMN.svg)
 

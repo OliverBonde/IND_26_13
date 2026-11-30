@@ -1,4 +1,4 @@
-# A4A: Starter-framework version
+# A4: Starter-framework version
 
 Group 13 (IND_26_13) · Course 41934 Advanced BIM
 
@@ -45,7 +45,7 @@ If a room has no usable IFC area quantity, `space_area_m2` is `null`. The exampl
 
 ## How to run it (Windows)
 
-Open a terminal in the `A4A` folder.
+Open a terminal in the `A4` folder.
 
 First time only, create a Python environment and install the dependencies:
 
