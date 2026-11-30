@@ -10,7 +10,9 @@
 
 ## Introduction
 
-[Briefly introduce the project, concept and use case.]
+Our project focuses on using OpenBIM to identify the required airborne sound insulation (R'w) between rooms in educational buildings according to BR18 §§368–376. We developed a Python-based tool that reads IFC models, allows users to classify rooms by function, identifies adjacent room pairs, and determines the required R'w values for the separating walls, based on BR18 Table 3.1. The results are presented in tables and visualized on floor plans, while cases requiring additional information are flagged for manual assessment.
+
+The intended use case is to support acousticians and building designers during the planning and design stages by making it easier to identify acoustic requirements. The tool determines the required sound insulation but does not verify whether the existing walls comply with these requirements.
 
 ### Previous assignments
 
@@ -96,7 +98,6 @@ Our professor Tim, though slightly misunderstood in his pedagogical approach, ha
 
 Looking back from A1 to A5, we checked one value against a report, chose our own claim, explained how we got to our idea, built the tool and are now looking back at it. I came in not able to code, and I am leaving still not really able to code. But I understand much better how information flows through a model, and that the people using it are the ones who give it value.
 
-*I used Claude to help with the structure and wording of this reflection.*
 
 ---
 
@@ -197,3 +198,7 @@ Overall, I think the journey through A1–A5 was valuable and supported my under
 However, I believe the overall guidelines for the course could have been clearer. The assignments could be described more explicitly during classes, and additional practical exercises could help students better understand the objectives and expected outcomes.
 
 I would also have liked to see more interaction between the different focus groups. I think there is significant untapped potential in stronger collaboration between disciplines. This would shift the focus from developing a tool that only serves the needs of a single group toward creating solutions that can be integrated into a larger workflow. Such an approach would help students gain a better understanding of how other disciplines work, what information they require, and how BIM data can be structured to support collaboration across the entire design process.
+
+
+# Acknowledging the use of AI
+Generative AI was used for language improvements, proofreading and structuring of the written content.
