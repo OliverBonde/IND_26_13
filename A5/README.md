@@ -101,7 +101,6 @@ Looking back from A1 to A5, we checked one value against a report, chose our own
 
 ---
 
-
 # Individual reflection – Oliver
 
 ### Learning experience for the chosen concept
