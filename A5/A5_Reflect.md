@@ -1,9 +1,12 @@
 # A5: Reflect
 
-**Course:** 41934 – Advanced OpenBIM  
-**Group:** [Group number]  
-**Focus area:** [Focus area]  
-**Group members:** [Name 1], [Name 2], [Name 3]
+**Course:** 41934 Advanced Building Information Modeling (BIM)  
+**Focus area:** Indoor & Energy -> Building acoustics. <br>
+**Tool:** BR18 R'w Requirements checker <br>
+**Case model:** `26-01-D-ARCH.ifc`, however the tool works on any IFC. <br>
+**Group:** 13 <br>
+**Group members:** Kean (s263857), Oliver (s215300) & Sigurd (s223468) <br>
+
 
 ## Introduction
 
@@ -11,12 +14,13 @@
 
 ### Previous assignments
 
-- [A1 – Forensic BIM](INSERT_LINK) (optional)
-- [A2 – Use Case](INSERT_LINK) (optional)
-- [A3 – Teach](INSERT_LINK)
-- [A4 – Tool](INSERT_LINK)
+- [A1 – Forensic BIM](https://github.com/OliverBonde/IND_26_13/tree/main/A1)
+- [A2 – Use Case](https://github.com/OliverBonde/IND_26_13/tree/main/A2)
+- [A3 – Teach](https://github.com/OliverBonde/IND_26_13/tree/main/A3)
+- [A4A – Our tool](https://github.com/OliverBonde/IND_26_13/tree/main/A4A)
+- [*A4 – Starter-framework version of our tool*](https://github.com/OliverBonde/IND_26_13/tree/main/A4)
 
-## Group reflection: Feedback on the tutorial
+# Group reflection: Feedback on the tutorial
 
 ### Summary of peer feedback
 
@@ -32,7 +36,7 @@
 
 ---
 
-## Individual reflection – [Name 1]
+# Individual reflection – Kean
 
 ### Learning experience for the chosen concept
 
@@ -79,7 +83,7 @@
 
 ---
 
-## Individual reflection – [Name 2]
+# Individual reflection – Oliver
 
 ### Learning experience for the chosen concept
 
@@ -126,7 +130,7 @@
 
 ---
 
-## Individual reflection – [Name 3]
+# Individual reflection – Sigurd
 
 ### Learning experience for the chosen concept
 
@@ -167,15 +171,6 @@
 
 [How likely are you to use these tools professionally over the next ten years?]
 
-### Wrap-up: Journey through A1–A5
+### Wrap-up: Our journey through A1–A5
 
 [Reflect on your overall development, key lessons and how the assignments relate to each other.]
-
-<!--
-Submission checklist (remove or keep as an invisible comment):
-- One Markdown report for the group, with three individual reflections.
-- Include links to A3 and A4, and ensure the main README links to A5 (or otherwise connect A3–A5).
-- Submit on DTU Learn and include the GitHub repository/report link.
-- Do not upload the Skylab IFC model to GitHub. If using another IFC model, follow the prescribed repository folder structure.
-Assignment: https://timmcginley.github.io/41934/Assignments/A5.html
--->
