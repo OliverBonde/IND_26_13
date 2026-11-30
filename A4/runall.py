@@ -7,7 +7,7 @@ from pathlib import Path
 from space_data.src.main import analyse as space_analyser
 from settings import MODEL_PATH
 
-ANALYSES = {"window_count": space_analyser}
+ANALYSES = {"space_data": space_analyser}
 
 
 def save_result(result, results_dir):
