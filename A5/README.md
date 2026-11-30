@@ -101,52 +101,57 @@ Looking back from A1 to A5, we checked one value against a report, chose our own
 
 ---
 
+
 # Individual reflection – Oliver
 
 ### Learning experience for the chosen concept
 
 #### Initial and final competency level
 
-- **Beginning of the course:** [Level and explanation]
-- **End of the course:** [Level and explanation]
+- **Beginning of the course:** Before this course, my experience with BIM was fairly limited and mainly involved simple modelling. I mostly saw BIM as a way to create and view a 3D building model, rather than as a source of information that could be used for different engineering analyses. I would therefore place myself primarily at the Modeller level.
+
+- **End of the course:** I would now place myself closer to the Analyst level, with a much better understanding of how OpenBIM and IFC data can be used beyond modelling. Through our project, I learned how information about rooms, building elements and their relationships can be extracted from an IFC model and used to identify acoustic requirements. I have also become more aware of how much the result depends on the quality and completeness of the information in the model. I still have a lot to learn about IFC and programming, but I now have a better understanding of what is possible and how to approach an IFC-based problem.
 
 #### Remaining learning needs
 
-[What do you still need to learn?]
+I would like to learn more about the smarter ways BIM can be used in practice, beyond creating models. Examples from the course that I find particularly interesting include automated code checking, extracting quantities, checking model information and using BIM for design coordination. I also want a better understanding of how BIM coordination actually works on real projects, especially how architects, structural engineers and other disciplines exchange information, agree on requirements and handle inconsistencies between their models. Our own tool showed how important it is to know whether the information needed for a calculation is actually available and reliable.
 
 #### Future applications of OpenBIM
 
-[How might you apply OpenBIM in the future?]
+I can definitely see myself using OpenBIM in my future career as a consulting engineer, either by developing new tools or improving the one we created in this course. For example, small IFC-based scripts could help automate repetitive tasks such as checking room information, extracting quantities or identifying elements that require further investigation. I also see potential in using OpenBIM to support coordination between disciplines by making it easier to access and check information without depending on one specific modelling program. Our acoustic tool is a good example of how an otherwise time-consuming task can be made easier, while still leaving the final engineering judgement to the user.
 
 ### Process of developing the tutorial
 
 #### Relevance to future thesis work
 
-[Did the course help you formulate or answer questions relevant to a future thesis?]
+The course has definitely broadened my understanding of what BIM, OpenBIM and IFC can be used for, and it has made me more interested in exploring these possibilities further. It has also shown me that there can be an interesting research question behind something that initially looks like a simple technical task, such as whether the necessary information is available in a model and how reliably it can be used. However, I have not yet decided what I want to focus on in my thesis, so it is difficult to say whether this course will have a direct connection to it.
 
 #### Freedom of choice in use cases
 
-[Would fewer choices have been preferable? Why or why not?]
+No, I would definitely not have preferred less freedom of choice. I think the current level of freedom was appropriate because it allowed us to choose a problem we found interesting and develop our own approach to solving it. This also fits well with the iterative way of working in Agile Prototyping and Advanced Building Design, where an initial idea is developed and adjusted as new information and challenges appear. In our case, the freedom allowed us to explore an acoustic use case and adapt the tool as we learned what could realistically be done with the IFC model.
 
 #### Number and selection of tools
 
-[Was the number of tools appropriate? Should any be added or removed? Which ones and why?]
+Overall, I think the number of tools was appropriate. The different tools had different purposes: Bonsai helped us inspect IFC models, Python and IfcOpenShell made it possible to work with model data, and GitHub supported sharing and developing our work. I would not necessarily remove any of them, but I think it would have helped to see how they fit together in one complete workflow earlier in the course. Moving between several programs and environments can be confusing at first, and a small practical example from reading an IFC file to producing a useful result would have made the overall process easier to understand.
 
 ### Future use of advanced OpenBIM
 
 #### OpenBIM in the thesis
 
-[Are you likely to use OpenBIM tools in your thesis? Why or why not?]
+At this point, I cannot say for certain whether I will use OpenBIM tools in my thesis, since I have not decided on a topic yet. If I choose a subject related to BIM, digital design processes or the use of building data, it would be a natural opportunity to use IFC and perhaps develop or apply an OpenBIM tool. If the thesis takes a different, more theoretical direction, OpenBIM might be less relevant. Either way, I now know more about the possibilities available if a suitable problem comes up.
 
 #### OpenBIM in professional life
 
-[How likely are you to use these tools professionally over the next ten years?]
+I think it is very likely that I will use OpenBIM tools in my professional life over the next ten years. As a consulting engineer, there are many repetitive tasks involving building information that could potentially be made more efficient through automation. Our own tool demonstrated this by making it easier to identify the required R'w values between rooms instead of having to check each room combination manually against the BR18 requirements. I do not expect these tools to replace engineering judgement, but I can see them being useful for reducing routine work and allowing engineers to spend more time on assessing the results and making design decisions.
 
 ### Wrap-up: Journey through A1–A5
 
-[Reflect on your overall development, key lessons and how the assignments relate to each other.]
+Looking back at A1–A5, I think the biggest change has been in how I understand and approach BIM. In A1, we investigated whether information in a model matched other project documentation. In A2, we identified a specific problem and developed a use case, while A3 made us think about how to communicate our approach to others. In A4, we turned the idea into a working tool, and A5 has given us the opportunity to reflect on what we learned from that process.
+
+What I found particularly valuable was seeing how an IFC model can be used for much more than visualization. At the same time, developing the acoustic tool made it clear that automation depends on having the right information, and that not every decision can or should be made automatically. Our tool can identify required sound insulation values, but it cannot determine whether a wall actually meets those requirements. For me, that is an important lesson from the course: the value of OpenBIM is not only in what can be automated, but also in understanding the data, its limitations and how it can support better engineering decisions.
 
 ---
+
 # Individual reflection – Sigurd
 
 ### Learning experience for the chosen concept
