@@ -48,44 +48,55 @@ In **Stage D**, the tool can also be used as a validation tool to check the fina
 
 #### Initial and final competency level
 
-- **Beginning of the course:** [Level and explanation]
-- **End of the course:** [Level and explanation]
+- **Beginning of the course:** When this course started, I was super confused about how to navigate this digital platform of tools, such as Blender, which was new to me. I thought I had to learn these tools quickly and build up a certain program expertise. In a way that was still necessary, only this time it would mostly be about Visual Studio and GitHub. I am not a coder, and I didn't have any courses related to coding or anything similar during my bachelor. In A2 we rated how confident we were in Python, and I put 0, so on the Analyst levels I started below level 1. It was a little daunting to start, and I thought it would be super complex to work in this.
+
+- **End of the course:** Through time I realized that the most important tool was, ironically, the AI. This might sound like AI propaganda, but this tool is so flexible and versatile in its uses that the sky is the limit. I still cannot code. I admit I used the AI for "coding" tiny parts of the assignments, and mostly for troubleshooting our processes on the path through the assignments and lectures. I would now say I am around Analyst level 2: I can look through a model in Bonsai and run and adapt a short IfcOpenShell script, but not write a tool like our A4 myself.
+
+One of the best things I enjoyed in this course was the ability to just spend hours brainstorming and discussing ideas, learning about thought processes and the angles of different concepts, rather than focusing on tool expertise. Through this course I have learned to see the flow of information, and the value of having a source of information that is able to present itself in multiple dimensions and magnitudes of data modelling. A medium as flexible as IFC is an incredible node of information, and one of the main points of the course is to connect it into proper hubs that are able to translate it and receive feedback from both the provider and the receiver of the data.
+
+Our own project showed me how much that flow depends on people. In A1 the report said the new exterior walls had a U-value of 0.12 W/m²K, and the model said 0.88. In our acoustic tool, the BR18 rules turned out to be mostly a table. The hard part was knowing what each room is used for, because in building 2601 the room function is typed by hand ("boots", "Boots"). In A2 we wanted the tool to work that out by itself, but in A4 the user ended up choosing each room's category. I was a bit disappointed at first, but I think it was the right call, because the acoustician is the one who knows what a room is used for.
 
 #### Remaining learning needs
 
-[What do you still need to learn?]
+I need to learn more Python, so I can read code without asking AI every time, and how IFC connects spaces, walls and openings. I would also like to learn IDS, which I tried during A4 but Tim said was not needed. Most of our tool's limitations come from information missing in the model, and IDS is a way to ask for that information up front.
 
 #### Future applications of OpenBIM
 
-[How might you apply OpenBIM in the future?]
+I mostly see myself using OpenBIM together with LCA, which is my specialisation. LCA needs material data from the model, and that will probably have the same problems as our room names: missing, or typed by hand.
 
 ### Process of developing the tutorial
 
 #### Relevance to future thesis work
 
-[Did the course help you formulate or answer questions relevant to a future thesis?]
+I wrote the first draft of our A3 tutorial, "From an Interest to a Buildable BIM Tool Idea". The useful part was not the code but the steps: what is in the model, what is missing or typed by hand, and would the idea work on another building. So yes, especially the question from step 3: which information does the idea depend on, and is it really there? I would ask that for any thesis that uses a building model.
 
 #### Freedom of choice in use cases
 
-[Would fewer choices have been preferable? Why or why not?]
+No, I would not have preferred less choice. As the only group in our focus area we had to define the problem ourselves, and that is where I learned the most. What I missed was a clearer overview of what each assignment requires and what is extra.
 
 #### Number and selection of tools
 
-[Was the number of tools appropriate? Should any be added or removed? Which ones and why?]
+For me it was a lot. GitHub alone took me a while; at one point I committed a whole virtual environment folder to our repo. The important ones were Bonsai, IfcOpenShell and GitHub, and of course the AI. I would introduce the node-comply template earlier, since it came two weeks before the A4 deadline and I found it confusing to set up.
 
 ### Future use of advanced OpenBIM
 
 #### OpenBIM in the thesis
 
-[Are you likely to use OpenBIM tools in your thesis? Why or why not?]
+Probably yes, but more for getting information out of models than for building big programs. I take Advanced Building Design next spring, and our tool is meant for its stages B and C.
 
 #### OpenBIM in professional life
 
-[How likely are you to use these tools professionally over the next ten years?]
+Yes. A lot of calculation work is being automated, like our BR18 lookup, and what is left is deciding what to check and whether to trust the result. Tim said our tool was pretty cool but too much, and wanted just the core calculating function, simple enough for others to use. That taught me that even with AI, if I can't explain the code, I can't really stand behind the result.
 
 ### Wrap-up: Journey through A1–A5
 
-[Reflect on your overall development, key lessons and how the assignments relate to each other.]
+I have learned meaningfully that there is no true "objective mistake" or "problem". The users of these data points are human, and the only being that can put a value on your work is another human being. Therefore it is important that we don't view our problems so narrowly through the lens of direct failure, but maybe through the lens of expectation and the emotional mark attached to the present dilemma.
+
+Our professor Tim, though slightly misunderstood in his pedagogical approach, has amazing perspectives and angles on ideas and problems. For a long time I found the course vague, and I often wanted to know exactly what to hand in. But his wide capacity for an asymmetrical process of logical thinking is challenging, and a delight to reconstruct and participate in. I wish to relive these conversations about how information, a problem or even human behaviour is seen from a certain discipline and gravity. One of the most important things Tim teaches you is to evaluate whether a piece of thought should be allowed to contend for a place in your idea, and to think the idea through to the end.
+
+Looking back from A1 to A5, we checked one value against a report, chose our own claim, explained how we got to our idea, built the tool and are now looking back at it. I came in not able to code, and I am leaving still not really able to code. But I understand much better how information flows through a model, and that the people using it are the ones who give it value.
+
+*I used Claude to help with the structure and wording of this reflection.*
 
 ---
 
