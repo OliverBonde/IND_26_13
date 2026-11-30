@@ -4,10 +4,10 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-from window_count.src.main import analyse as count_windows
+from space_data.src.main import analyse as space_analyser
 from settings import MODEL_PATH
 
-ANALYSES = {"window_count": count_windows}
+ANALYSES = {"window_count": space_analyser}
 
 
 def save_result(result, results_dir):
