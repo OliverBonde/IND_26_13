@@ -24,13 +24,15 @@
 
 ### Summary of peer feedback
 
-[Summarise the feedback received, strengths and suggested improvements.]
+We hardly got any feedback on the tutorial apart from "great work", and thus there is not much to reflect on.
 
 ### Did the tool address the identified use case?
 
 [Answer here, considering feedback and limitations.]
 
 ### Advanced Building Design stage
+Mainly stages B and C, when the room layout is mostly fixed but the walls can still change. In stage D it can be used to check the final model.
+
 
 [Identify and justify the relevant stage(s): A, B, C and/or D.]
 
